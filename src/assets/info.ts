@@ -9,8 +9,8 @@ export const paperList: PAPER[] = [
     "authorsA": "Junxian Liu, Xin Wu, Li Yuan, Xinhuan Shu, ",
     "authorsB": "*",
     "type": "Conference",
-    "year": 2026,
-    "abbr": "ICLR",
+    "year": 2027,
+    "abbr": "ICLR 2027",
     "full": "International Conference on Learning Representations",
     "honor": "",
     "materials": {} as MATERIALS
@@ -24,7 +24,7 @@ export const paperList: PAPER[] = [
     "authorsB": ", Dazhen Deng",
     "type": "Conference",
     "year": 2027,
-    "abbr": "AAAI",
+    "abbr": "AAAI 2027",
     "full": "Proceedings of the AAAI Conference on Artificial Intelligence",
     "honor": "",
     "materials": {} as MATERIALS
@@ -38,7 +38,7 @@ export const paperList: PAPER[] = [
     "authorsB": "*,  Junxian Liu, Zhuanjie Chen, Xinhuan Shu, Yi Cai",
     "type": "Conference",
     "year": 2027,
-    "abbr": "IEEE ICSE",
+    "abbr": "IEEE ICSE 2027",
     "full": "Proceedings of the 2027 International Conference on Software Engineering",
     "honor": "",
     "materials": {} as MATERIALS
