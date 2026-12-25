@@ -173,6 +173,20 @@ export const paperList: PAPER[] = [
     } as MATERIALS
   },
   {
+    "category": ["ai"],
+    "tags": ["Large Language Model", "Trustworthy AI"],
+    "thumb": "./pub/SpecEdit/featured.png",
+    "title": "SpecEdit: A Spectral Approach for Multi-Round Knowledge Editing",
+    "authorsA": "Junxian Liu, ",
+    "authorsB": "*, Xin Wu, Dazhen Deng, Yi Cai",
+    "type": "Conference",
+    "year": 2026,
+    "abbr": "ACL (Findings)",
+    "full": "Findings of the Association for Computational Linguistics: ACL 2026, 3159-3175",
+    "honor": "",
+    "materials": { "Paper": "./pub/SpecEdit/SpecEdit.pdf", "Code": "https://github.com/MKCatch/SpecEdit" } as MATERIALS
+  },
+  {
     "category": ["vis+ai", "va"],
     "tags": ["Multimodality", "Layout Algorithm", "Trustworthy AI"],
     "thumb": "./pub/DKMap/featured.png",
