@@ -102,7 +102,8 @@ export const paperList: PAPER[] = [
     "full": "ACM CHI Conference on Human Factors in Computing Systems 2026",
     "honor": "",
     "materials": {
-      "Paper": "./pub/DensityBars/DensityBars.pdf"
+      "Paper": "./pub/DensityBars/DensityBars.pdf",
+      "Video": "https://youtu.be/kpUQmXXa6yE"
     } as MATERIALS
   },
   {
