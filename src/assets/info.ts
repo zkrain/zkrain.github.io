@@ -41,7 +41,7 @@ export const paperList: PAPER[] = [
     "abbr": "IEEE ICSE 2027",
     "full": "Proceedings of the 2027 International Conference on Software Engineering",
     "honor": "",
-    "materials": {} as MATERIALS
+    "materials": { "Code": "https://github.com/nkzhang01/PageWeaver" } as MATERIALS
   },
   {
     "category": ["ai"],
