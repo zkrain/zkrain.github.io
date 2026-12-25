@@ -61,6 +61,62 @@ function News() {
             for more information.
           </span>
         </div>
+
+        <div className="news">
+          <span className="time">2026.12</span>
+          <span className="item">
+            Our paper{" "}
+            <em>
+              "Multi-Hop Knowledge Editing via Intermediate-Entity
+              Representation Alignment"
+            </em>{" "}
+            got accepted by <b>ICLR 2027</b>. Congratulations to Junxian and all
+            co-authors! 🎉
+          </span>
+        </div>
+        <div className="news">
+          <span className="time">2026.12</span>
+          <span className="item">
+            Our paper{" "}
+            <em>
+              "RectiMem: Active Visual-Semantic Rectification and Compression
+              for Long-Horizon GUI Agents"
+            </em>{" "}
+            got accepted by <b>AAAI 2027</b>. Congratulations to Peizhi and all
+            co-authors! 🎉
+          </span>
+        </div>
+        <div className="news">
+          <span className="time">2026.11</span>
+          <span className="item">
+            Our paper{" "}
+            <em>
+              "PageWeaver: Towards Modular Multi-Page UI-to-Code Generation"
+            </em>{" "}
+            got accepted by <b>IEEE ICSE 2027</b>. Congratulations to Nankun and
+            all co-authors! 🎉
+          </span>
+        </div>
+        <div className="news">
+          <span className="time">2026.8</span>
+          <span className="item">
+            Our paper{" "}
+            <em>
+              "SMADE-IE: Sparse Multi-Agent Framework with Evidence-Driven
+              Debate for Zero-Shot Information Extraction"
+            </em>{" "}
+            got accepted by <b>EMNLP 2026</b>. Congratulations to Kenfeng and
+            all co-authors! 🎉
+          </span>
+        </div>
+
+        <div className="news">
+          <span className="time">2026.04</span>
+          <span className="item">
+            Fengyan and Mingwei was attending ACM CHI 2026 in 📍Barcelona,
+            Spain.
+          </span>
+        </div>
         <div className="news">
           <span className="time">2026.04</span>
           <span className="item">
@@ -73,15 +129,6 @@ function News() {
             <b>PacificVis 2026</b>. Congratulations! 🎉
           </span>
         </div>
-
-        <div className="news">
-          <span className="time">2026.04</span>
-          <span className="item">
-            Fengyan and Mingwei was attending ACM CHI 2026 in 📍Barcelona,
-            Spain.
-          </span>
-        </div>
-
         <div className="news">
           <span className="time">2026.04</span>
           <span className="item">
@@ -93,7 +140,6 @@ function News() {
             Junxian and all co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2026.01</span>
           <span className="item">
@@ -153,7 +199,6 @@ function News() {
             co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2026.01</span>
           <span className="item">
@@ -166,7 +211,6 @@ function News() {
             co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2026.01</span>
           <span className="item">
@@ -186,7 +230,6 @@ function News() {
             CAD/CG 2026.
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.12</span>
           <span className="item">
@@ -197,7 +240,6 @@ function News() {
             at Guangdong University of Technology, Guangzhou, China
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.12</span>
           <span className="item">
@@ -210,7 +252,6 @@ function News() {
             co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.11</span>
           <span className="item">
@@ -218,7 +259,6 @@ function News() {
             coffee and chat!
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.7</span>
           <span className="item">
@@ -227,7 +267,6 @@ function News() {
             ChinaVis at 📍Hangzhou, China.
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.11</span>
           <span className="item">
@@ -265,7 +304,6 @@ function News() {
             all the co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.06</span>
           <span className="item">
@@ -277,7 +315,6 @@ function News() {
             was selected as <b>Oral Presentation</b>! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.05</span>
           <span className="item">
@@ -290,7 +327,6 @@ function News() {
             the co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.05</span>
           <span className="item">
@@ -303,7 +339,6 @@ function News() {
             and all the co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.04</span>
           <span className="item">
@@ -311,7 +346,6 @@ function News() {
             CAD/CG 2025.
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.04</span>
           <span className="item">
@@ -324,7 +358,6 @@ function News() {
             co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.03</span>
           <span className="item">
@@ -336,7 +369,6 @@ function News() {
             all the co-authors! 🎉
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.02</span>
           <span className="item">
@@ -351,7 +383,6 @@ function News() {
             👩‍⚖️ for IEEE VIS 2025.
           </span>
         </div>
-
         <div className="news">
           <span className="time">2025.01</span>
           <span className="item">
