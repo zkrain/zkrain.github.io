@@ -6,7 +6,7 @@ interface MATERIALS {
 declare const paperCategories = ['va', 'vis+ai', 'application', 'hci', 'ai', 'mining', 'infovis', 'scivis', 'survey'] as const
 type paperCategory = typeof paperCategories[number]
 
-declare const tagCategories = ['Urban Computing', 'Trustworthy AI', 'Software Engineering', 'Data Visualization', 'Vis Authoring', 'Large Language Model', 'Multimodality', 'Education', 'Empirical Study', 'Trajectory Analysis', 'Time Series', 'Layout Algorithm', 'Decision Making', 'CAD', 'Spatial Network', "Diagnosis", "3D"] as const
+declare const tagCategories = ['Urban Computing', 'Trustworthy AI', 'Software Engineering', 'Data Visualization', 'Vis Authoring', 'Large Language Model', 'Multimodality', 'Education', 'Empirical Study', 'Trajectory Analysis', 'Time Series', 'Generation', 'Layout Algorithm', 'Decision Making', 'CAD', 'Spatial Network', "Diagnosis", "3D"] as const
 type tagCategory = typeof tagCategories[number]
 
 interface PAPER {

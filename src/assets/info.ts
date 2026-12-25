@@ -58,6 +58,38 @@ export const paperList: PAPER[] = [
     "materials": { "Paper": "./pub/SMADE/SMADE.pdf" } as MATERIALS
   },
   {
+    "category": ["vis+ai", "infovis"],
+    "tags": ["Data Visualization", "Large Language Model", "Generation"],
+    "thumb": "./pub/CAMV/featured.png",
+    "title": "CAMV: A Framework for Context-Aware Multi-View Visualization of Data Analysis Results",
+    "authorsA": "Yanna Lin, Liwenhan Xie, Leixian Shen, Zhuochen Jin, Sicheng Song, ",
+    "authorsB": ", Huamin Qu, Ke Xu",
+    "type": "Journal",
+    "year": 2026,
+    "abbr": "DSE",
+    "full": "Data Science and Enginnering",
+    "honor": "Spotlight",
+    "materials": {
+      "Paper": "./pub/CAMV/CAMV.pdf"
+    } as MATERIALS
+  },
+  {
+    "category": ["vis+ai", "infovis"],
+    "tags": ["Data Visualization", "Large Language Model", "Generation", "Vis Authoring"],
+    "thumb": "./pub/GeoAuthor/featured.png",
+    "title": "GeoAuthor: Linking Text and Visualization for Geographic Article Authoring",
+    "authorsA": "Zhenning Chen, Hanbei Zhan, Shifu Chen, ",
+    "authorsB": ", Di Weng, Yingcai Wu",
+    "type": "Journal",
+    "year": 2026,
+    "abbr": "IEEE TVCG",
+    "full": "IEEE Transactions on Visualization and Computer Graphics",
+    "honor": "",
+    "materials": {
+      "Paper": "./pub/GeoAuthor/GeoAuthor.pdf"
+    } as MATERIALS
+  },
+  {
     "category": ["hci", "vis+ai"],
     "tags": ["Data Visualization", 'Empirical Study', "Time Series"],
     "thumb": "./pub/DensityBars/featured.png",
@@ -86,7 +118,8 @@ export const paperList: PAPER[] = [
     "full": "ACM CHI Conference on Human Factors in Computing Systems 2026",
     "honor": "",
     "materials": {
-      "Paper": "./pub/VeriGrader/VeriGrader.pdf"
+      "Paper": "./pub/VeriGrader/VeriGrader.pdf",
+      "Video": "https://www.youtube.com/watch?v=rXQkh5Y_JGc"
     } as MATERIALS
   },
   {
@@ -118,7 +151,9 @@ export const paperList: PAPER[] = [
     "full": "IEEE Pacific Visualization Conference 2026",
     "honor": "Honourable Mention Award (Conference Track)",
     "materials": {
-      "Paper": "./pub/TrajGram/TrajGram.pdf"
+      "Paper": "./pub/TrajGram/TrajGram.pdf",
+      "Video": "https://youtu.be/JzO2j2Bvxto",
+      "Code": "https://github.com/BenStone44/TrajGram"
     } as MATERIALS
   },
   {
@@ -354,7 +389,8 @@ export const paperList: PAPER[] = [
     "honor": "",
     "materials": {
       "Paper": "./pub/ChronoDeck/ChronoDeck.pdf",
-      "video": "https://www.youtube.com/watch?v=SQV6F4w3vJ8"
+      "Video": "https://www.youtube.com/watch?v=SQV6F4w3vJ8",
+      "Code": "https://github.com/ChronoDeck/ChronoDeck"
     } as MATERIALS
   },
   {
@@ -372,7 +408,7 @@ export const paperList: PAPER[] = [
     "materials": {
       "Paper": "./pub/TraDyssey/TraDyssey.pdf",
       "Cite": "./pub/TraDyssey/cite.bib",
-      "video": "https://www.youtube.com/watch?v=673wZI2U_lY"
+      "Video": "https://www.youtube.com/watch?v=673wZI2U_lY"
     } as MATERIALS
   },
   {

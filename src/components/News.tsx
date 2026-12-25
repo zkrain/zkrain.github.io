@@ -111,6 +111,32 @@ function News() {
         </div>
 
         <div className="news">
+          <span className="time">2026.7</span>
+          <span className="item">
+            Our paper{" "}
+            <em>
+              "GeoAuthor: Linking Text and Visualization for Geographic Article
+              Authoring"
+            </em>{" "}
+            got accepted by <b>IEEE TVCG</b>. Congratulations to Zhenning and
+            all co-authors! 🎉
+          </span>
+        </div>
+
+        <div className="news">
+          <span className="time">2026.5</span>
+          <span className="item">
+            Our paper{" "}
+            <em>
+              "CAMV: A Framework for Context-Aware Multi-View Visualization of
+              Data Analysis Results"
+            </em>{" "}
+            got accepted by <b>DSE</b>. Congratulations to Yanna and all
+            co-authors! 🎉
+          </span>
+        </div>
+
+        <div className="news">
           <span className="time">2026.04</span>
           <span className="item">
             Fengyan and Mingwei was attending ACM CHI 2026 in 📍Barcelona,
